@@ -1,0 +1,17 @@
+{
+  "name": "gzhdy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "微信公众号培训班详情单页",
+  "scripts": {
+    "install:all": "npm install --prefix server; npm install --prefix web; npm install --prefix admin",
+    "seed": "npm run seed --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:web": "npm run dev --prefix web",
+    "dev:admin": "npm run dev --prefix admin",
+    "dev": "concurrently -n api,h5,admin -c blue,green,magenta \"npm run dev:server\" \"npm run dev:web\" \"npm run dev:admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
